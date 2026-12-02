@@ -44,17 +44,6 @@ I build real-time backend systems in **Java / Spring Boot** and **Node.js**; tes
 | **Frontend** | React · Vue 3 · Vite · Tailwind CSS |
 | **DevOps & Cloud** | Docker · Docker Compose · Git · AWS (EC2, S3, IAM, Lambda) · Vercel · Render |
 
----
-
-### Problem Solving
-
-Practicing DSA in **Java**, currently focused on **graph algorithms**:
-BFS/DFS, topological sort, cycle detection, bipartite graphs, multi-source BFS, Dijkstra, 0-1 BFS, Bellman-Ford, Floyd-Warshall.
-
-**Currently learning:** Graph Theory · AWS Solutions Architect – Associate (exam Feb 2027) · Dynamic Programming
-
----
-
 ### 💼 Experience
 
 **Freelance Web Developer** — [Black Cat Security](https://blackcatltd.ca/) · Dec 2025
@@ -68,4 +57,4 @@ Designed, built and deployed a production React website for a Lower Mainland sec
 
 📫 [LinkedIn](http://www.linkedin.com/in/anhad-dhiman-47b79a260) · anhad.dhiman003@gmail.com
 
-<sub>Off the clock: I push shiny buttons on my smart rock to make it do smarter things.</sub>
+<sub>Off the clock: You can find me in the mountains</sub>
