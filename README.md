@@ -1,60 +1,79 @@
-# Hi, I'm Anhad :)
-
-Backend-focused developer and final-year **Bachelor of IT** student at Kwantlen Polytechnic University (GPA 3.77, Dean's List ×5), based in Metro Vancouver.
-I build real-time backend systems in **Java / Spring Boot** and **Node.js**; test them using — JUnit 5, MockMvc, Vitest and ship them in Docker.
-
-🔍 **Open to Co-ops (January – August 2027) or Full-time job oppurtunities** in backend development, test automation or DevOps.
-
+# Hi, I'm Anhad
+ 
+Backend developer finishing a **Bachelor of Technology in Information Technology** at Kwantlen Polytechnic University in April 2027 (GPA 3.83/4.3, Dean's List for 5 consecutive terms). Based in Surrey, BC.
+ 
+I build and test REST and real-time APIs in **Java (Spring Boot)** and **Node.js (Express)** on **PostgreSQL**, with Docker and GitHub Actions for builds and CI.
+ 
+**Open to full-time backend and DevOps roles from spring 2027.**
+ 
 ---
-
-###  Featured Projects
-
-**[Chatroom](https://github.com/anhad-dhiman/Chatroom)** — Real-time chat application
-`Java 21` `Spring Boot` `WebSockets (STOMP)` `PostgreSQL` `React` `TypeScript` `Python` `Selenium` `GitHub Actions` `Docker`
-* 96 automated tests across four layers: JUnit and MockMvc, Vitest, and a Python + Selenium end-to-end suite that uses two browsers to verify real-time WebSocket delivery
-* GitHub Actions CI that lints, runs every test layer and smoke-tests the Docker image on PostgreSQL on every push; failing checks block merges
-* One Bash entry point (`run-tests.sh`) used identically locally and in CI, plus a written test plan with entry/exit criteria, defect severity levels and quality metrics
-* Event-driven backend that publishes events only after the database transaction commits, with JWT auth and authorization enforced over both HTTP and WebSocket
-
-**[Build Your Setup](https://github.com/anhad-dhiman/Build-your-Setup)** — Gaming setup platform
-`Vue 3` `PostgreSQL` `Vercel Serverless` `IGDB API`
-- Rule-based recommendation engine that builds complete gaming setups from games, budget, preferences and hardware compatibility
-- bcrypt + JWT in httpOnly cookies, protected routes, and an IGDB-powered "Can I Run It?" check
-
-**[Community Resource Navigator](https://github.com/anhad-dhiman/Resource-Navigator)** *(team project, in progress)*
-`React` `Node.js / Express` `PostgreSQL (Supabase)` `Claude API`
-- AI-assisted search that helps Metro Vancouver residents find verified community services by describing their need in plain language
-- Database-first design: the AI interprets the query and explains matches, but every resource detail comes from verified records — never from the model
-- Built with a prompt-injection boundary, schema-validated AI output, and a database-only fallback when the AI is unavailable
-
-**[Cyber Rogue](https://github.com/anhad-dhiman/Cyber-Rogue)** — 2D action game engine
-`Java (Processing)`
-- Fixed-step game loop, dynamic camera, and finite-state-machine enemy AI (idle, patrol, chase, boss combat)
-
+ 
+## Featured projects
+ 
+### [Resource Navigator](https://github.com/anhad-dhiman/Resource-Navigator)
+ 
+`Node.js` `Express` `PostgreSQL` `React` `Gemini API` | Team lead, team of 2
+ 
+Plain-language search for 99 Metro Vancouver community services. I built the public app, API and database; my teammate owned the admin portal.
+ 
+- Handled 500 concurrent simulated users in k6 load tests of the deployed read API: 40,696 requests, 0 failures, 738 ms p95 latency (225 ms at 250 users)
+- Falls back from Gemini to Groq to PostgreSQL full-text search, so search still works when AI fails
+- Returns only staff-verified database records, never AI-written listings
+- 100+ automated tests on the public app, plus a proxy gate that blocks rate-limit bypass
+ 
+*The hosted backend is offline to avoid hosting costs. The repo has local setup steps.*
+ 
+### [LectureFind](https://github.com/anhad-dhiman/LectureFind)
+ 
+`Java 21` `Spring Boot` `Elasticsearch` `PostgreSQL` `React` `Docker` | Sole developer
+ 
+Search engine that finds the exact lecture page for a query across 460 pages.
+ 
+- Raised nDCG@10 by 27% (0.57 to 0.73) and Precision@5 by 26% (0.56 to 0.71) on a 15-query development set by adding synonyms and tuning BM25
+- Raised nDCG@10 on paraphrased queries by 84% (0.31 to 0.57)
+- Built an evaluation API that scores each ranking change against 133 graded relevance judgments
+ 
+### [Chatroom](https://github.com/anhad-dhiman/Chatroom)
+ 
+`Java 21` `Spring Boot` `WebSocket (STOMP)` `PostgreSQL` `React` `TypeScript` `Docker` | Individual project
+ 
+Real-time chat with rooms, direct messages, presence and unread counts.
+ 
+- 96 automated tests across JUnit, Vitest and Selenium, including two-browser checks of live delivery
+- GitHub Actions runs linting, every test layer and a Docker smoke test on each pull request
+- Publishes events only after the database transaction commits, so clients never see rolled-back messages
+- Enforces JWT auth and authorization over both HTTP and WebSocket
+ 
+### More projects
+ 
+- **[Build your Setup](https://github.com/anhad-dhiman/Build-your-Setup)** (`Vue 3` `PostgreSQL` `Vercel` `IGDB API`): course project that recommends a full gaming setup from your games, budget and hardware compatibility
+- **[Cyber Rogue](https://github.com/anhad-dhiman/Cyber-Rogue)** (`Java` `Processing`): 2D action game with a fixed-step game loop, dynamic camera and state-machine enemy AI
+ 
 ---
-
-### 🛠️ Tech Stack
-
-| | |
-|---|---|
-| **Languages** | Java · Python · JavaScript · TypeScript · SQL · C++ |
-| **Backend** | Spring Boot · Spring Security · WebSockets (STOMP) · REST · Node.js · Express · JWT · Flyway |
-| **Testing** | JUnit 5 · Spring Boot Test · MockMvc · AssertJ · Vitest · React Testing Library |
-| **Databases** | PostgreSQL · MySQL · H2 |
-| **Frontend** | React · Vue 3 · Vite · Tailwind CSS |
-| **DevOps & Cloud** | Docker · Docker Compose · Git · AWS (EC2, S3, IAM, Lambda) · Vercel · Render |
-
-### 💼 Experience
-
-**Freelance Web Developer** — [Black Cat Security](https://blackcatltd.ca/) · Dec 2025
+ 
+## Experience
+ 
+**Freelance Web Developer**, [Black Cat Security](https://blackcatltd.ca/) | Dec 2025
+ 
 Designed, built and deployed a production React website for a Lower Mainland security company, from client requirements through hosting on Vercel.
-
-### 📜 Certifications
-- Machine Learning Specialization — DeepLearning.AI & Stanford (2025)
-- AWS Certified Solutions Architect – Associate — *in progress*
-
+ 
+## Technical skills
+ 
+| Area | Tools |
+|---|---|
+| **Languages** | Java, Python, JavaScript, TypeScript, SQL; familiar with C and C++ |
+| **Backend** | Spring Boot, Spring Security, Node.js, Express, REST APIs, WebSocket, JWT, Flyway |
+| **Data and search** | PostgreSQL, MySQL, Elasticsearch, pandas, NumPy |
+| **Testing** | JUnit 5, MockMvc, Vitest, React Testing Library, pytest, Selenium, k6 |
+| **DevOps and cloud** | Docker, GitHub Actions, Git, Bash, AWS (EC2, S3, IAM, Lambda), Vercel |
+| **Frontend** | React, Tailwind CSS |
+ 
+## Certifications
+ 
+- Machine Learning Specialization, DeepLearning.AI and Stanford (2025)
+ 
 ---
-
-📫 [LinkedIn](http://www.linkedin.com/in/anhad-dhiman-47b79a260) · anhad.dhiman003@gmail.com
-
-<sub>Off the clock: You can find me in the mountains</sub>
+ 
+[LinkedIn](https://www.linkedin.com/in/anhad-dhiman-47b79a260) | [anhad.dhiman003@gmail.com](mailto:anhad.dhiman003@gmail.com)
+ 
+<sub>Off the clock, you can find me in the mountains.</sub>
