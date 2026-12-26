@@ -1,10 +1,11 @@
 # Hi, I'm Anhad
  
-Backend developer finishing a **Bachelor of Technology in Information Technology** at Kwantlen Polytechnic University in April 2027 (GPA 3.83/4.3, Dean's List for 5 consecutive terms). Based in Surrey, BC.
+Backend developer finishing a **Bachelor of Technology in Information Technology** at Kwantlen Polytechnic University in April 2027 (GPA 3.83/4.3). Based in Surrey, BC.
  
-I build and test REST and real-time APIs in **Java (Spring Boot)** and **Node.js (Express)** on **PostgreSQL**, with Docker and GitHub Actions for builds and CI.
+I build stuff in **Java (Spring Boot)** and **Node.js (Express)**, with Docker and GitHub Actions for builds and CI.
  
 **Open to full-time backend and DevOps roles from spring 2027.**
+**PLEASE HIRE ME. I PROMISE I KNOW MY STUFF (╥-╥)**
  
 ---
  
